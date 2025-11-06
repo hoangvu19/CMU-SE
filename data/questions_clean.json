@@ -1,0 +1,2498 @@
+[
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The term 'enterprise architecture' describes ...",
+    "choices": [
+      "software elements of a system.",
+      "hardware elements and how they are interconnected.",
+      "business structuresandhowtheyareinterconnected.",
+      "both the hardware and software elements of a system."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 1
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Enterprise and system architecture... adhere. E. none of the above",
+    "choices": [
+      "provideanenvironment inwhichsoftwareoperates.",
+      "provide requirements and constraints to which software architecture must",
+      "arelikelytobeassociatedwithoneormoresoftware architectures.",
+      "all of the above"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 2
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is a concern of software architecture? E. None of the above SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Software elements of the system",
+      "Human elements of the system",
+      "Hardware elements of the system",
+      "All of the above"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 3
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Software architecture is an abstraction of a system that...",
+    "choices": [
+      "suppresses details of what software elements do internally.",
+      "shows how software elements will be implemented.",
+      "describes the algorithms and data structures used by software elements.",
+      "identifiesthepublicandprivateinterfacesofsoftwareelements."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 4
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The 'externally visible properties' of a software architecture's elements refers to all of the following except...",
+    "choices": [
+      "quality attributes of those elements.",
+      "\"as is\" design of those elements.",
+      "functionsandservicesprovidedbythoseelements.",
+      "resourcesprovided and usedby thoseelements."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 5
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not true concerning software architecture? relationships. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "An architecture comprises many different structures.",
+      "Anarchitectureisbestdescribedbyasingle,coherent structure.",
+      "An architectural structure might show runtime elements and relationships.",
+      "An architectural structure might show non-runtime elements and"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 6
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is true concerning software architecture? interfaces.",
+    "choices": [
+      "Architecture is concerned primarily with the private details of element",
+      "Anarchitectureiscomposedofafixedsetofcandidate structures.",
+      "Every system has an architecture, explicit or implicit.",
+      "Asoftwarearchitectureistheplannedimplementationofa system."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 7
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following cannot be inferred from the description of a software architecture's elements?",
+    "choices": [
+      "How many elements a system has",
+      "The design of individual elements",
+      "Commonalities between system elements",
+      "Relationships between system elements"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 8
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not true of architectural patterns? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "They are often selected to promote various quality attribute properties.",
+      "Theyare well-knownsolutionstorecurringdesignproblems.",
+      "They are industry-defined standards for software design.",
+      "They are often selected in the early stages of architectural design."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 9
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following would not be part of a reference model?",
+    "choices": [
+      "Whatmajorfunctionsasystemisexpectedtoperform",
+      "Howsystemfunctionsareallocatedtosoftwareelements",
+      "What data flows to,from, and between system functions",
+      "Which functions are mandatory and which are optional"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 10
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following would not be part of a reference architecture? implementation of the architecture",
+    "choices": [
+      "Elements of the architecture and their externally visible properties",
+      "Relationships between elements and the properties of those elements",
+      "Which elements, relationships, and properties are optional in any given",
+      "How to instantiate the architecture for a particular application"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 11
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) There are three primary reasons why a software architecture is important. Which of the following is not one of them? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "It reveals early design decisions about a system.",
+      "It enables communication among stakeholders regarding the system.",
+      "It ensures implementation conformance to a defined specification.",
+      "It is a transferable, reusable abstraction of a system."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 12
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Softwarearchitectureprovidesacommonframeof referenceforallof the following except... resources.",
+    "choices": [
+      "negotiating requirements with stakeholders.",
+      "keeping the customer informed of progress and cost.",
+      "minimizingtheamountof timespentincomponentdesign.",
+      "decidinghow tostructurethedevelopmentorganization and allocate"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 13
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is least likely to be imposed on the implementation by software architecture?",
+    "choices": [
+      "Test procedures",
+      "Process-scheduling priorities",
+      "Elements and interactions",
+      "Data sharing"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 14
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following processes within a development organization is not affected by software architecture? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Budgeting and scheduling",
+      "Partitioning and assigning work",
+      "Performing user testing",
+      "Planning testing and deployment"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 15
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Software architecture allows us to predict...",
+    "choices": [
+      "howmuchthesystemwillimpact thetechnologicalenvironment.",
+      "how well quality attributes will be achieved.",
+      "how satisfied customers will be with the product.",
+      "how often requirements will change."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 16
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Architecture helps us to reason about and manage change, because it partitions all changes into these three classes of change:",
+    "choices": [
+      "requirements, design, and implementation changes.",
+      "local, nonlocal, and architectural changes.",
+      "high-level design, detailed design, and coding changes.",
+      "life-cycle, process, and practice changes."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 17
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Onceanarchitecture hasbeendefined,itcan beanalyzedandprototypedasa skeletal system. Which of the following is not a benefit of this approach? identified. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Elementscanbepluggedintoaskeletalframeworkof the architecture.",
+      "Risky elements can be identified and prototyped.",
+      "Thesystemisexecutableearlyintheproduct'slifecycle.",
+      "Development can proceed before the architectural mismatches have been"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 18
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is false regarding software architecture? conformance estimates.",
+    "choices": [
+      "Software architecture enables more accurate cost and schedule estimates.",
+      "Software architecture enables more accurate project planning and tracking.",
+      "Software architecture enables more accurate process",
+      "Software architecture enables more accurate predictions of resource usage."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 19
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Software architecture can serve as the basis of a strategic reuse agenda that includes reuse of all of the following except...",
+    "choices": [
+      "product-specific functionality and qualities.",
+      "work breakdown structures and requirements.",
+      "project personnel and experience.",
+      "components andstandards."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 20
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Architecture-based development... incorporated into the system. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "focuses on composing elements rather than programming them.",
+      "relaxes constraints on which third-party products can be",
+      "avoids implementation standards to promote flexibility.",
+      "inhibits component interchangeability."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 21
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Architecture enables template-based development. Which of the following isnot true of this type of development?",
+    "choices": [
+      "Templates can be used to localize how elements interact.",
+      "Templatescanbeusedtocodeelement interactionframeworks.",
+      "Templates speed up development and increase reliability.",
+      "Templates promote standardization but reduce performance."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 22
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following structures is most likely to be of interest in determining how modifiable software is in termsof supportinga new hardware platform?",
+    "choices": [
+      "Uses structure",
+      "Shared-datarepositorystructure",
+      "Implementation structure",
+      "Work assignment structure"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 23
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following structures is most likely to be of interest in determining how secure a system is from unauthorized external access? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Implementation structure",
+      "Deployment structure",
+      "Class/generalization structure",
+      "Decomposition structure"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 24
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following structures is most likely to be of interest in determining how well a system will perform when faced by simultaneous access by1,000 users?",
+    "choices": [
+      "Layered structure",
+      "Process structure",
+      "Work assignment structure",
+      "Implementation structure"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 25
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Architects primarily focus on designing whatever structures will provide them with the most leverage in achieving... E. none of the above",
+    "choices": [
+      "the functional requirements of the system.",
+      "the operational requirements of the system.",
+      "thequalityattributesrequirementsof thesystem.",
+      "all of the above"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 26
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The Architecture Business Cycle best refers to... E. none of the above SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "the business, social, and technical influences on an architecture.",
+      "the influence of architecture on cost, schedule, and resource allocation.",
+      "the cyclic nature of architecture-centric development.",
+      "the ideal lifecycle modelfor architecture-based development."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 27
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of these factors is least likely to influence the design of a software architecture?",
+    "choices": [
+      "The architect's background and experience",
+      "Thetechnicalenvironment inwhichthesystemisdeveloped",
+      "The way in which the architecture is represented",
+      "The structure of the development organization"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 28
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Why should software architects involve stakeholders early in the life cycle of a system?",
+    "choices": [
+      "Toinformstakeholdersof thesystem'spriorities",
+      "To limit the real constraints of a system",
+      "To manage stakeholder expectations",
+      "To discuss design alternatives"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 29
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of thefollowing might bean organizational influence on software architectures? E. None of the above SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Available expertise",
+      "Organizational structure",
+      "Investment in existing assets",
+      "All of the above"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 30
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The existing technical environment will...",
+    "choices": [
+      "be the most influential cost driver of the system.",
+      "bea key factor in minimizing the constraints imposed on a system.",
+      "likely influence the design of an architecture.",
+      "have the least impact on the cost of the system."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 31
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Thedesignchoicesmadebyasoftwarearchitectmightbeinfluencedbyhisor her... E. none of the above",
+    "choices": [
+      "past experience in designing service-oriented architectures.",
+      "personal goals and objectives.",
+      "education and training.",
+      "all of the above"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 32
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The design of an architecture is least likely to influence... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "the formation of development teams.",
+      "development, test, and integration activities.",
+      "conformancetoproject trackingandreportingpractices.",
+      "resource allocation in schedules and budgets."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 33
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Software architecture does not offer which of the following benefits? specification",
+    "choices": [
+      "Allowing the company to enter a specific market segment",
+      "Guaranteeing that implementations will conform to the architecture",
+      "Providing a basis for resource allocation and budgeting",
+      "Enablingefficientproductionand deploymentof similar systems"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 34
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Occasionally, a system or architecture will introduce itself into the technical environment inawaythatwillimpact thearchitecturaldesignofmanysystemsfor theforeseeable future. Allof thefollowing areexamplesof this except for:",
+    "choices": [
+      "The World Wide Web",
+      "C++",
+      "Service-oriented architecture",
+      "Windows operating system"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 35
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Understanding the influences described by the Architecture Business Cycle helps the architect todomany things.Whichof thefollowing isnotoneof them? architectural design SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Realizethatsystemrequirementsarenot theonlyinfluenceon",
+      "Determinewhenandhowtheseinfluenceswilloccurduringthe life cycle",
+      "Activelylookforandassesstheimpactofsuchinfluencesonthe architecture",
+      "Prepareforandmanagetheseinfluencesthroughout thelife cycle"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 36
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following architectural influences can affect customer requirements? kinds of architectures for their systems. systems and components. E. None of the above",
+    "choices": [
+      "Customers perceive the benefit of existing architectures and want similar",
+      "Customers will alter their requirements based on the availability of existing",
+      "Customersaskfor featuresthatareavailableonexistingsystems.",
+      "All of the above"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 37
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following offers the best example of a non-operational description of a quality attribute requirement? six months.\" factor of 20.\" use.\" records.\" SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Modifiability: \"Developers mustbe able to port the software to a Mac within",
+      "Performance: \"The software must outperform competing software by a",
+      "Usability: \"The system shall be easy for operations personnel to learn and",
+      "Security: \"The system shall prevent all unauthorized access to top-secret"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 38
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following best describes \"quality attributes?\" by stakeholders achieve the desired functionality marketability usedasabasisfordeterminingwhetherasystemis \"fit for purpose\"",
+    "choices": [
+      "Propertiesof workproductsorgoodsby whichtheir qualitywill be judged",
+      "Properties of software systems that drive how systems will be partitioned to",
+      "Propertiesof workproductsorgoodsthatdeterminetheir",
+      "Properties of software systems that are well defined by industry standardsand"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 39
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Quality attributes requirements are derived from...",
+    "choices": [
+      "stakeholderconcerns.",
+      "industry standards.",
+      "functional requirements.",
+      "architectural structure."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 40
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not true concerning quality attributes? andguaranteesthat thosequalitieswillbemetinthefinal implementation of the system. negative impact on other quality attributes. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Quality attributes have a significant influence on the architecture of a system.",
+      "Architectural decisions are often made to promote various quality attributes.",
+      "Architectureprovidesthefoundationforachievingquality attributes",
+      "Changesinanarchitecturetopromoteonequalityattributemay have a"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 41
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not true concerning the functional requirements of a system? requirements. requirements. system.",
+    "choices": [
+      "We can achieve functional requirements using any architecture.",
+      "Functional requirements often have associated quality attribute",
+      "We can achieve functional requirements yet fail to meet quality attribute",
+      "Functional requirements have a significant influence on the architecture of a"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 42
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Failingtounderstandthequalityattributerequirementsforasystemisoftenthe result of... requirements. requirements.",
+    "choices": [
+      "ignoring industry-standard definitions for those requirements.",
+      "wide variation in the vocabulary used to describe those requirements.",
+      "a lack of tool support for recording and tracking those",
+      "followingalife-cyclemodel thatdoesnotaccommodatethose"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 43
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) A \"quality attribute scenario\"is... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "the relationship between different qualities of a system.",
+      "alistofallqualityattributesrelevanttosomepartofasystem.",
+      "a shortdescription ofhowa user willinteract with some partofa system.",
+      "a short description of how a system should respond to some stimulus."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 44
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not part of a quality attribute scenario?",
+    "choices": [
+      "Environment",
+      "Response measure",
+      "Evaluation",
+      "Stimulus source"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 45
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The main purpose of developing quality attribute scenarios is to...",
+    "choices": [
+      "better understand quality attributes requirements.",
+      "select architectural patterns.",
+      "unveil conflicting stakeholder requirements.",
+      "select architectural tactics."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 46
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following statements is true? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "A general scenario is an instantiation of a concrete scenario.",
+      "A concrete scenario is an instantiation of a general scenario.",
+      "Concrete scenarios are system independent.",
+      "Generalscenariosareformedbycombiningconcretescenarios."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 47
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following statements is not true? about quality attribute requirements.",
+    "choices": [
+      "General scenarios can help stakeholders communicate more effectively",
+      "General scenarios are system-specific but domain-independent scenarios.",
+      "General scenarios can help stakeholders develop concrete scenarios.",
+      "General scenarios can be developed for any quality attribute."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 48
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The Quality Attribute Workshop (QAW) engages stakeholders to...",
+    "choices": [
+      "evaluate the design of a system.",
+      "discover thequalityattributerequirementsforasystem.",
+      "determine whether a system is \"fit for purpose\".",
+      "propose and select system design alternatives."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 49
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The Quality Attribute Workshop (QAW) is best used... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "before architectural design.",
+      "during architectural design.",
+      "after architectural design but before non-architectural design.",
+      "during non-architectural design."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 50
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following results from the Quality Attribute Workshop (QAW)?",
+    "choices": [
+      "Improved allocation of project resources",
+      "Consensusonthenon-architecturaldesignforasystem",
+      "Reducedandbettercontrolover stakeholdercommunication",
+      "Increased stakeholder communication"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 51
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following best describes the relationship between architectural patterns and architectural tactics?",
+    "choices": [
+      "Any tactic implements different patterns.",
+      "Patterns and tactics are equivalent.",
+      "A pattern may employ one or more tactics.",
+      "Tactics and patterns are unrelated."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 52
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not part of describing or determining an architectural pattern? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Implementation details",
+      "Interaction mechanisms or connectors",
+      "Semantic constraints",
+      "Element types"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 53
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The purpose of applying patterns in software architecture is to...",
+    "choices": [
+      "build multiple related systems.",
+      "address one or more architectural tactics.",
+      "isolate one or more quality attributes.",
+      "promoteoneormorequalityattributes."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 54
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The purpose of identifying patterns in a software architecture is to...",
+    "choices": [
+      "improve stakeholder communication.",
+      "help predict specific qualities in an architecture.",
+      "enable reuse of legacy systems.",
+      "helpbuildmultipleproductsinaproduct line."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 55
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) A software architecture view is... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "an opinion regarding software architecture.",
+      "arepresentation ofastructurefoundina softwaresystem.",
+      "a collection of UML diagrams.",
+      "a list of elements in a software system."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 56
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Documenting a software architecture is best described as a process of... support non-architectural design. more than one view. quality attributes requirements. development and management teams.",
+    "choices": [
+      "documenting the structures, elements, and relationships that will best",
+      "documentingrelevantviewsandthenaddinginformationthat applies to",
+      "documenting runtime interactions and behaviors and their impact on",
+      "documentingthemodulestructuresthatwillbestsupport the"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 57
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which type of architectural view shows sets of code units?",
+    "choices": [
+      "Allocation views",
+      "Module views",
+      "Component-and-connector views",
+      "User action/feedback views"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 58
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which type of architectural view shows the runtime interactions of sets of elements? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Allocation views",
+      "Module views",
+      "Component-and-connector views",
+      "User action/feedback views"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 59
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which type of architectural view shows how software and non-software elements are related within a system?",
+    "choices": [
+      "Allocation views",
+      "Module views",
+      "Component-and-connector views",
+      "User action/feedback views"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 60
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) A process view of a system's software architecture would most likely be used to reasonaboutwhichof thefollowingqualityattributepropertiesof thatsystem?",
+    "choices": [
+      "Maintainability and buildability",
+      "Performance and reliability",
+      "Security and modifiability",
+      "Reusability and availability"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 61
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) An allocation view of a software architecture shows... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "runtime behavior and interactions of elements.",
+      "code units that implement functionality.",
+      "user interactions with system elements.",
+      "relationships between software elements to environment elements."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 62
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Adeploymentviewofasystem'ssoftwarearchitecturewouldmost likelybeused toreasonaboutwhichof thefollowingqualityattributepropertiesof thatsystem?",
+    "choices": [
+      "Modifiability and security",
+      "Availability and affordability",
+      "Reusability and reliability",
+      "Interoperabilityandsubsetability"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 63
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Oneof themost important factorstoconsider whendeciding which views to develop for an architectureis... development. correctness of views. maintenance.",
+    "choices": [
+      "what life-cycle model will befollowed during the courseof",
+      "whatnotationandprocesswillbeusedforcreatingandverifying the",
+      "what tools are available for view creation, dissemination, and",
+      "which views will best serve stakeholder needs."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 64
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Views often include information about all of the following except for... experimentation. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "a primary presentation, element catalog, and context diagram.",
+      "driving architectural requirements and design rationale.",
+      "results of design-related analysis, prototyping, and",
+      "pseudodescriptionsforkeyalgorithmsanddatabaseschemata."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 65
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Beyondviews,it isuseful todescribeallof thefollowing whendocumentingan architecture except for... requirements. elements.",
+    "choices": [
+      "a system overview and documentation roadmap.",
+      "the major architectural approaches taken and their relationship to key",
+      "the relationship between implementation constructs and architectural",
+      "a mapping between architectural elements and key requirements."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 66
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) One should not proceed with architectural design until...",
+    "choices": [
+      "architectural drivers are known with some confidence.",
+      "functional requirementshavebeendocumentedandvalidated.",
+      "quality attribute requirements have been documented and validated.",
+      "design constraints have been documented and validated."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 67
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following istrue? architectural design. requirements analysis. architectural design. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Non-architecturaldesignshouldbeginonlyafter thecompletion of",
+      "Architecturaldesignshouldnotbeginbeforethecompletionof",
+      "Non-architectural designmaybeginbeforethecompletion of",
+      "Architecturaldesignshouldbeginbeforerequirementsanalysis."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 68
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Attribute-Driven Design (ADD) is an approach to defining software architecture where decomposition is basedon... cohesion. requirements. coherence.",
+    "choices": [
+      "minimizing interactions between architecturally significant elements.",
+      "recursive decomposition of functional partitions to maximize architectural",
+      "applying architectural patterns and tactics to satisfy quality attribute",
+      "compartmentalizing functions and behaviors to maximize architectural"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 69
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not an input of the ADD method?",
+    "choices": [
+      "Quality attribute requirements",
+      "Module decomposition requirements",
+      "Functional requirements",
+      "Design constraints"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 70
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Whichof thefollowing isleast likely tobeabenefitofarchitectureevaluations? invalidrequirements. architecture to correct problems. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Theyprovideinput intowhereanarchitecturecanbeimproved.",
+      "Theyprovideaforumforidentifyinganddiscussingunclear, missing, or",
+      "Theyallowimmediatestakeholder inputabouthowtoredesign an",
+      "They result in improved communications between stakeholders."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 71
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is the least desirable point in the software life cycle to perform an architectureevaluation?",
+    "choices": [
+      "When acquiring a system",
+      "When building asystem",
+      "When the system is first released",
+      "When substantial changes are proposed for a system"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 72
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is unlikely to be a cost associated with architecture evaluations?",
+    "choices": [
+      "Managing an organization's architecture evaluation capability",
+      "Training the evaluation team",
+      "Excessive communication among stakeholders",
+      "Loss of productivity for senior designers"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 73
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Architecture evaluation methods generally fall into what two categories? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Scenario verification and prototyping techniques",
+      "Questioning and measuring techniques",
+      "Simulation-basedandquestionnaire-basedtechniques",
+      "Checklist and quantitative techniques"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 74
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In questionnaire-based evaluation techniques...",
+    "choices": [
+      "the architect answers a prepared list of questions.",
+      "detailed sets of yes/no questions focus on particular qualities.",
+      "the quality of the design process is measured.",
+      "specific interactions between a system and stakeholder are described."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 75
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In scenario-based evaluation techniques...",
+    "choices": [
+      "the architect answers a prepared list of questions.",
+      "detailed sets of yes/no questions focus on particular qualities.",
+      "the quality of the design process is measured.",
+      "specific interactions between a system and stakeholder are described."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 76
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In checklist-based evaluation techniques... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "the architect answers a prepared list of questions.",
+      "detailed sets of yes/no questions focus on particular qualities.",
+      "the quality of the design process is measured.",
+      "specific interactions between a system and stakeholder are described."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 77
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In an architectural evaluation, the term \"metrics\" means...",
+    "choices": [
+      "quantitative and observablemeasuresof anarchitecture.",
+      "numericmeasuresof thequalityof thedesignprocess.",
+      "numericmeasures of thequalityof theevaluationprocess.",
+      "standardized butqualitativemeasuresof an architecture."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 78
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not a focus of metric-based architecture evaluations?",
+    "choices": [
+      "Results of applying metrics.",
+      "Choosing a set of metrics",
+      "Comparing different sets of metrics",
+      "Assumptionsunderlyingthe metrics"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 79
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not a typical output from an architectural evaluation? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Detailed implementation plans",
+      "Enhancedsystemdocumentation",
+      "Setsofscenariosfor futureuse",
+      "Sets of ranked risks or issues"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 80
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The purpose of the ATAM is to...",
+    "choices": [
+      "discover the right architecture for a system.",
+      "assess the consequences of architectural decisions.",
+      "provide precise analyses.",
+      "comparecompetingarchitecturaldesignsforasystem."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 81
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) A quality attribute utilitytree... tradeoffs.",
+    "choices": [
+      "facilitates the derivation of quality attribute scenarios from architectural",
+      "measures the utility of proposed design alternatives.",
+      "maps architectural patterns to quality attributes.",
+      "prioritizes a list of quality attribute scenarios."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 82
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In the context of software architecture evaluations, which of the following best describes \"a risk?\" responses positively while negatively affecting others attribute response measure SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "A potentially problematic architectural decision",
+      "Anarchitectural decisionthataffectsoneormorequality attribute",
+      "An architectural decision that is positively correlated to at least one quality",
+      "A good architectural decision implicit in the architecture"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 83
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In the context of software architecture evaluations, which of the following best describes \"a tradeoff?\" responses positively while negatively affecting others attribute response measure",
+    "choices": [
+      "A potentially problematic architectural decision",
+      "Anarchitectural decisionthataffectsoneormorequality attribute",
+      "An architectural decision that is positively correlated to at least one quality",
+      "A good architectural decision implicit in the architecture"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 84
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In the context of software architecture evaluations, which of the following best describes \"a sensitivity point?\" responses positively while negatively affecting others attribute response measure SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "A potentially problematic architectural decision",
+      "Anarchitectural decisionthataffectsoneormorequality attribute",
+      "An architectural decision that is positively correlated to at least one quality",
+      "A good architectural decision implicit in the architecture"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 85
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In the context of software architecture evaluations, which of the following best describes \"a nonrisk?\" responses positively while negatively affecting others attribute response measure",
+    "choices": [
+      "A potentially problematic architectural decision",
+      "Anarchitectural decisionthataffectsoneormorequality attribute",
+      "An architectural decision that is positively correlated to at least one quality",
+      "A good architectural decision implicit in the architecture"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 86
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not characteristic of a software product line? features. of core assets.",
+    "choices": [
+      "A software product line comprises a set of similar software systems.",
+      "Productsinasoftwareproduct lineshareacommon,managed set of",
+      "A software product line minimizes constraints on product variation.",
+      "Products in a software product line are developedfrom a common set"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 87
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Software product line architectures epitomize strategic, planned reuse that might very well include reuse of all of the following except for... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "architectural designs, code, and test plans.",
+      "requirements, performance models,andnetworkloadanalyses.",
+      "work breakdown structures, project plans, and project schedules.",
+      "user documentation, product-specific features, and development tools."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 88
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The \"scope\" of a product line architecture refers to... E. none of the above",
+    "choices": [
+      "what stakeholders will be involved in defining the product line.",
+      "whichproductsareincludedintheproduct lineand whichare not.",
+      "what markets and users will be targeted by the product line.",
+      "how product variations willimpact thedevelopment schedule."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 89
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The scope of a product line should be... product line. and to minimize maintenance efforts. able to satisfy. E. none of the above",
+    "choices": [
+      "asnarrow aspossibleto maximizethebenefitweget from developing the",
+      "not too narrow and not too broad to justify the investment in development",
+      "asbroadaspossibletomaximizethenumberof stakeholder needs we are",
+      "defined broadly until the first product is released."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 90
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Variationbetweentwoormoreproductsinasoftwareproduct linemight include differences in... E. none of the above SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "functionalandqualityattributerequirements.",
+      "target platforms and product configurations.",
+      "target markets and user interfaces.",
+      "all of the above"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 91
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Whichof thefollowinganswersisfalse?It isparticularlyimportant toevaluatea product line architecture because... organization. developed separately. for a single product.",
+    "choices": [
+      "agoodarchitecturemaybecritical tothesuccessof the",
+      "productsthatdeviatefromthecoreassetbasecanbeidentified and",
+      "many software systems will depend on the architecture.",
+      "theinvestment isgreater thantheinvestment increatingthe architecture"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 92
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of thefollowing answers is false ? It isparticularlyimportant toevaluatea product line architecture because... organization. developed separately. for a single product.",
+    "choices": [
+      "agoodarchitecturemaybecritical tothesuccessof the",
+      "productsthatdeviatefromthecoreassetbasecanbeidentified and",
+      "many software systems will depend on the architecture.",
+      "theinvestment isgreater thantheinvestment increatingthe architecture"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 93
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not true for product lines? members.",
+    "choices": [
+      "Tools and processes must be robust.",
+      "Architecture must support variation between skills of development team",
+      "Software components must be designed to be general.",
+      "Architecturemustsupportvariationbetweenproducts."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 94
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The World Wide Web case study illustrates all of the following except... requirements. environment. requirements.",
+    "choices": [
+      "the Architecture Business Cycle in action.",
+      "how technological advances tend to stabilize attribute",
+      "the influence an architecture can have on the technical, business, and social",
+      "how architectural decisions lead to the achievement of quality attribute"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 95
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Whichof thefollowing factorscontributedtheleast tothesuccessofCelsius Tech's software product line architecture? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Domainknowledgeandexperiencewithsimilarsystems",
+      "Building similar systems in parallel",
+      "Coding expertise in command and control systems",
+      "Emphasis on information hiding and encapsulation"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 96
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The term 'enterprise architecture' describes ...",
+    "choices": [
+      "software elements of a system.",
+      "hardware elements and how they are interconnected.",
+      "business structuresandhowtheyareinterconnected.",
+      "both the hardware and software elements of a system."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 97
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Enterprise and system architecture... adhere. E. none of the above",
+    "choices": [
+      "provideanenvironment inwhichsoftwareoperates.",
+      "provide requirements and constraints to which software architecture must",
+      "arelikelytobeassociatedwithoneormoresoftware architectures.",
+      "all of the above"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 98
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is a concern of software architecture? E. None of the above SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Software elements of the system",
+      "Human elements of the system",
+      "Hardware elements of the system",
+      "All of the above"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 99
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Software architecture is an abstraction of a system that...",
+    "choices": [
+      "suppresses details of what software elements do internally.",
+      "shows how software elements will be implemented.",
+      "describes the algorithms and data structures used by software elements.",
+      "identifiesthepublicandprivateinterfacesofsoftwareelements."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 100
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The 'externally visible properties' of a software architecture's elements refers to all of the following except...",
+    "choices": [
+      "quality attributes of those elements.",
+      "\"as is\" design of those elements.",
+      "functionsandservicesprovidedbythoseelements.",
+      "resourcesprovided and usedby thoseelements."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 101
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not true concerning software architecture? relationships. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "An architecture comprises many different structures.",
+      "Anarchitectureisbestdescribedbyasingle,coherent structure.",
+      "An architectural structure might show runtime elements and relationships.",
+      "An architectural structure might show non-runtime elements and"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 102
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is true concerning software architecture? interfaces.",
+    "choices": [
+      "Architecture is concerned primarily with the private details of element",
+      "Anarchitectureiscomposedofafixedsetofcandidate structures.",
+      "Every system has an architecture, explicit or implicit.",
+      "Asoftwarearchitectureistheplannedimplementationofa system."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 103
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following cannot be inferred from the description of a software architecture's elements?",
+    "choices": [
+      "How many elements a system has",
+      "The design of individual elements",
+      "Commonalities between system elements",
+      "Relationships between system elements"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 104
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not true of architectural patterns? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "They are often selected to promote various quality attribute properties.",
+      "Theyare well-knownsolutionstorecurringdesignproblems.",
+      "They are industry-defined standards for software design.",
+      "They are often selected in the early stages of architectural design."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 105
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following would not be part of a reference model?",
+    "choices": [
+      "Whatmajorfunctionsasystemisexpectedtoperform",
+      "Howsystemfunctionsareallocatedtosoftwareelements",
+      "What data flows to,from, and between system functions",
+      "Which functions are mandatory and which are optional"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 106
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following would not be part of a reference architecture? implementation of the architecture",
+    "choices": [
+      "Elements of the architecture and their externally visible properties",
+      "Relationships between elements and the properties of those elements",
+      "Which elements, relationships, and properties are optional in any given",
+      "How to instantiate the architecture for a particular application"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 107
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) There are three primary reasons why a software architecture is important. Which of the following is not one of them? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "It reveals early design decisions about a system.",
+      "It enables communication among stakeholders regarding the system.",
+      "It ensures implementation conformance to a defined specification.",
+      "It is a transferable, reusable abstraction of a system."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 108
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Softwarearchitectureprovidesacommonframeof referenceforallof the following except... resources.",
+    "choices": [
+      "negotiating requirements with stakeholders.",
+      "keeping the customer informed of progress and cost.",
+      "minimizingtheamountof timespentincomponentdesign.",
+      "decidinghow tostructurethedevelopmentorganization and allocate"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 109
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is least likely to be imposed on the implementation by software architecture?",
+    "choices": [
+      "Test procedures",
+      "Process-scheduling priorities",
+      "Elements and interactions",
+      "Data sharing"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 110
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following processes within a development organization is not affected by software architecture? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Budgeting and scheduling",
+      "Partitioning and assigning work",
+      "Performing user testing",
+      "Planning testing and deployment"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 111
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Software architecture allows us to predict...",
+    "choices": [
+      "howmuchthesystemwillimpact thetechnologicalenvironment.",
+      "how well quality attributes will be achieved.",
+      "how satisfied customers will be with the product.",
+      "how often requirements will change."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 112
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Architecture helps us to reason about and manage change, because it partitions all changes into these three classes of change:",
+    "choices": [
+      "requirements, design, and implementation changes.",
+      "local, nonlocal, and architectural changes.",
+      "high-level design, detailed design, and coding changes.",
+      "life-cycle, process, and practice changes."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 113
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Onceanarchitecture hasbeendefined,itcan beanalyzedandprototypedasa skeletal system. Which of the following is not a benefit of this approach? identified. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Elementscanbepluggedintoaskeletalframeworkof the architecture.",
+      "Risky elements can be identified and prototyped.",
+      "Thesystemisexecutableearlyintheproduct'slifecycle.",
+      "Development can proceed before the architectural mismatches have been"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 114
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is false regarding software architecture? conformance estimates.",
+    "choices": [
+      "Software architecture enables more accurate cost and schedule estimates.",
+      "Software architecture enables more accurate project planning and tracking.",
+      "Software architecture enables more accurate process",
+      "Software architecture enables more accurate predictions of resource usage."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 115
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Software architecture can serve as the basis of a strategic reuse agenda that includes reuse of all of the following except...",
+    "choices": [
+      "product-specific functionality and qualities.",
+      "work breakdown structures and requirements.",
+      "project personnel and experience.",
+      "components andstandards."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 116
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Architecture-based development... incorporated into the system. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "focuses on composing elements rather than programming them.",
+      "relaxes constraints on which third-party products can be",
+      "avoids implementation standards to promote flexibility.",
+      "inhibits component interchangeability."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 117
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Architecture enables template-based development. Which of the following isnot true of this type of development?",
+    "choices": [
+      "Templates can be used to localize how elements interact.",
+      "Templatescanbeusedtocodeelement interactionframeworks.",
+      "Templates speed up development and increase reliability.",
+      "Templates promote standardization but reduce performance."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 118
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following structures is most likely to be of interest in determining how modifiable software is in termsof supportinga new hardware platform?",
+    "choices": [
+      "Uses structure",
+      "Shared-datarepositorystructure",
+      "Implementation structure",
+      "Work assignment structure"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 119
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following structures is most likely to be of interest in determining how secure a system is from unauthorized external access? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Implementation structure",
+      "Deployment structure",
+      "Class/generalization structure",
+      "Decomposition structure"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 120
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following structures is most likely to be of interest in determining how well a system will perform when faced by simultaneous access by1,000 users?",
+    "choices": [
+      "Layered structure",
+      "Process structure",
+      "Work assignment structure",
+      "Implementation structure"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 121
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Architects primarily focus on designing whatever structures will provide them with the most leverage in achieving... E. none of the above",
+    "choices": [
+      "the functional requirements of the system.",
+      "the operational requirements of the system.",
+      "thequalityattributesrequirementsof thesystem.",
+      "all of the above"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 122
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The Architecture Business Cycle best refers to... E. none of the above SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "the business, social, and technical influences on an architecture.",
+      "the influence of architecture on cost, schedule, and resource allocation.",
+      "the cyclic nature of architecture-centric development.",
+      "the ideal lifecycle modelfor architecture-based development."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 123
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of these factors is least likely to influence the design of a software architecture?",
+    "choices": [
+      "The architect's background and experience",
+      "Thetechnicalenvironment inwhichthesystemisdeveloped",
+      "The way in which the architecture is represented",
+      "The structure of the development organization"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 124
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Why should software architects involve stakeholders early in the life cycle of a system?",
+    "choices": [
+      "Toinformstakeholdersof thesystem'spriorities",
+      "To limit the real constraints of a system",
+      "To manage stakeholder expectations",
+      "To discuss design alternatives"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 125
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of thefollowing might bean organizational influence on software architectures? E. None of the above SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Available expertise",
+      "Organizational structure",
+      "Investment in existing assets",
+      "All of the above"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 126
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The existing technical environment will...",
+    "choices": [
+      "be the most influential cost driver of the system.",
+      "bea key factor in minimizing the constraints imposed on a system.",
+      "likely influence the design of an architecture.",
+      "have the least impact on the cost of the system."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 127
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Thedesignchoicesmadebyasoftwarearchitectmightbeinfluencedbyhisor her... E. none of the above",
+    "choices": [
+      "past experience in designing service-oriented architectures.",
+      "personal goals and objectives.",
+      "education and training.",
+      "all of the above"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 128
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The design of an architecture is least likely to influence... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "the formation of development teams.",
+      "development, test, and integration activities.",
+      "conformancetoproject trackingandreportingpractices.",
+      "resource allocation in schedules and budgets."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 129
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Software architecture does not offer which of the following benefits? specification",
+    "choices": [
+      "Allowing the company to enter a specific market segment",
+      "Guaranteeing that implementations will conform to the architecture",
+      "Providing a basis for resource allocation and budgeting",
+      "Enablingefficientproductionand deploymentof similar systems"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 130
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Occasionally, a system or architecture will introduce itself into the technical environment inawaythatwillimpact thearchitecturaldesignofmanysystemsfor theforeseeable future. Allof thefollowing areexamplesof this except for:",
+    "choices": [
+      "The World Wide Web",
+      "C++",
+      "Service-oriented architecture",
+      "Windows operating system"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 131
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Understanding the influences described by the Architecture Business Cycle helps the architect todomany things.Whichof thefollowing isnotoneof them? architectural design SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Realizethatsystemrequirementsarenot theonlyinfluenceon",
+      "Determinewhenandhowtheseinfluenceswilloccurduringthe life cycle",
+      "Activelylookforandassesstheimpactofsuchinfluencesonthe architecture",
+      "Prepareforandmanagetheseinfluencesthroughout thelife cycle"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 132
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following architectural influences can affect customer requirements? kinds of architectures for their systems. systems and components. E. None of the above",
+    "choices": [
+      "Customers perceive the benefit of existing architectures and want similar",
+      "Customers will alter their requirements based on the availability of existing",
+      "Customersaskfor featuresthatareavailableonexistingsystems.",
+      "All of the above"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 133
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following offers the best example of a non-operational description of a quality attribute requirement? six months.\" factor of 20.\" use.\" records.\" SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Modifiability: \"Developers mustbe able to port the software to a Mac within",
+      "Performance: \"The software must outperform competing software by a",
+      "Usability: \"The system shall be easy for operations personnel to learn and",
+      "Security: \"The system shall prevent all unauthorized access to top-secret"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 134
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following best describes \"quality attributes?\" by stakeholders achieve the desired functionality marketability usedasabasisfordeterminingwhetherasystemis \"fit for purpose\"",
+    "choices": [
+      "Propertiesof workproductsorgoodsby whichtheir qualitywill be judged",
+      "Properties of software systems that drive how systems will be partitioned to",
+      "Propertiesof workproductsorgoodsthatdeterminetheir",
+      "Properties of software systems that are well defined by industry standardsand"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 135
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Quality attributes requirements are derived from...",
+    "choices": [
+      "stakeholderconcerns.",
+      "industry standards.",
+      "functional requirements.",
+      "architectural structure."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 136
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not true concerning quality attributes? andguaranteesthat thosequalitieswillbemetinthefinal implementation of the system. negative impact on other quality attributes. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Quality attributes have a significant influence on the architecture of a system.",
+      "Architectural decisions are often made to promote various quality attributes.",
+      "Architectureprovidesthefoundationforachievingquality attributes",
+      "Changesinanarchitecturetopromoteonequalityattributemay have a"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 137
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not true concerning the functional requirements of a system? requirements. requirements. system.",
+    "choices": [
+      "We can achieve functional requirements using any architecture.",
+      "Functional requirements often have associated quality attribute",
+      "We can achieve functional requirements yet fail to meet quality attribute",
+      "Functional requirements have a significant influence on the architecture of a"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 138
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Failingtounderstandthequalityattributerequirementsforasystemisoftenthe result of... requirements. requirements.",
+    "choices": [
+      "ignoring industry-standard definitions for those requirements.",
+      "wide variation in the vocabulary used to describe those requirements.",
+      "a lack of tool support for recording and tracking those",
+      "followingalife-cyclemodel thatdoesnotaccommodatethose"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 139
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) A \"quality attribute scenario\"is... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "the relationship between different qualities of a system.",
+      "alistofallqualityattributesrelevanttosomepartofasystem.",
+      "a shortdescription ofhowa user willinteract with some partofa system.",
+      "a short description of how a system should respond to some stimulus."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 140
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not part of a quality attribute scenario?",
+    "choices": [
+      "Environment",
+      "Response measure",
+      "Evaluation",
+      "Stimulus source"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 141
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The main purpose of developing quality attribute scenarios is to...",
+    "choices": [
+      "better understand quality attributes requirements.",
+      "select architectural patterns.",
+      "unveil conflicting stakeholder requirements.",
+      "select architectural tactics."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 142
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following statements is true? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "A general scenario is an instantiation of a concrete scenario.",
+      "A concrete scenario is an instantiation of a general scenario.",
+      "Concrete scenarios are system independent.",
+      "Generalscenariosareformedbycombiningconcretescenarios."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 143
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following statements is not true? about quality attribute requirements.",
+    "choices": [
+      "General scenarios can help stakeholders communicate more effectively",
+      "General scenarios are system-specific but domain-independent scenarios.",
+      "General scenarios can help stakeholders develop concrete scenarios.",
+      "General scenarios can be developed for any quality attribute."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 144
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The Quality Attribute Workshop (QAW) engages stakeholders to...",
+    "choices": [
+      "evaluate the design of a system.",
+      "discover thequalityattributerequirementsforasystem.",
+      "determine whether a system is \"fit for purpose\".",
+      "propose and select system design alternatives."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 145
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The Quality Attribute Workshop (QAW) is best used... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "before architectural design.",
+      "during architectural design.",
+      "after architectural design but before non-architectural design.",
+      "during non-architectural design."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 146
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following results from the Quality Attribute Workshop (QAW)?",
+    "choices": [
+      "Improved allocation of project resources",
+      "Consensusonthenon-architecturaldesignforasystem",
+      "Reducedandbettercontrolover stakeholdercommunication",
+      "Increased stakeholder communication"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 147
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following best describes the relationship between architectural patterns and architectural tactics?",
+    "choices": [
+      "Any tactic implements different patterns.",
+      "Patterns and tactics are equivalent.",
+      "A pattern may employ one or more tactics.",
+      "Tactics and patterns are unrelated."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 148
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not part of describing or determining an architectural pattern? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Implementation details",
+      "Interaction mechanisms or connectors",
+      "Semantic constraints",
+      "Element types"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 149
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The purpose of applying patterns in software architecture is to...",
+    "choices": [
+      "build multiple related systems.",
+      "address one or more architectural tactics.",
+      "isolate one or more quality attributes.",
+      "promoteoneormorequalityattributes."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 150
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The purpose of identifying patterns in a software architecture is to...",
+    "choices": [
+      "improve stakeholder communication.",
+      "help predict specific qualities in an architecture.",
+      "enable reuse of legacy systems.",
+      "helpbuildmultipleproductsinaproduct line."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 151
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) A software architecture view is... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "an opinion regarding software architecture.",
+      "arepresentation ofastructurefoundina softwaresystem.",
+      "a collection of UML diagrams.",
+      "a list of elements in a software system."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 152
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Documenting a software architecture is best described as a process of... support non-architectural design. more than one view. quality attributes requirements. development and management teams.",
+    "choices": [
+      "documenting the structures, elements, and relationships that will best",
+      "documentingrelevantviewsandthenaddinginformationthat applies to",
+      "documenting runtime interactions and behaviors and their impact on",
+      "documentingthemodulestructuresthatwillbestsupport the"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 153
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which type of architectural view shows sets of code units?",
+    "choices": [
+      "Allocation views",
+      "Module views",
+      "Component-and-connector views",
+      "User action/feedback views"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 154
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which type of architectural view shows the runtime interactions of sets of elements? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Allocation views",
+      "Module views",
+      "Component-and-connector views",
+      "User action/feedback views"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 155
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which type of architectural view shows how software and non-software elements are related within a system?",
+    "choices": [
+      "Allocation views",
+      "Module views",
+      "Component-and-connector views",
+      "User action/feedback views"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 156
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) A process view of a system's software architecture would most likely be used to reasonaboutwhichof thefollowingqualityattributepropertiesof thatsystem?",
+    "choices": [
+      "Maintainability and buildability",
+      "Performance and reliability",
+      "Security and modifiability",
+      "Reusability and availability"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 157
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) An allocation view of a software architecture shows... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "runtime behavior and interactions of elements.",
+      "code units that implement functionality.",
+      "user interactions with system elements.",
+      "relationships between software elements to environment elements."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 158
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Adeploymentviewofasystem'ssoftwarearchitecturewouldmost likelybeused toreasonaboutwhichof thefollowingqualityattributepropertiesof thatsystem?",
+    "choices": [
+      "Modifiability and security",
+      "Availability and affordability",
+      "Reusability and reliability",
+      "Interoperabilityandsubsetability"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 159
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Oneof themost important factorstoconsider whendeciding which views to develop for an architectureis... development. correctness of views. maintenance.",
+    "choices": [
+      "what life-cycle model will befollowed during the courseof",
+      "whatnotationandprocesswillbeusedforcreatingandverifying the",
+      "what tools are available for view creation, dissemination, and",
+      "which views will best serve stakeholder needs."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 160
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Views often include information about all of the following except for... experimentation. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "a primary presentation, element catalog, and context diagram.",
+      "driving architectural requirements and design rationale.",
+      "results of design-related analysis, prototyping, and",
+      "pseudodescriptionsforkeyalgorithmsanddatabaseschemata."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 161
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Beyondviews,it isuseful todescribeallof thefollowing whendocumentingan architecture except for... requirements. elements.",
+    "choices": [
+      "a system overview and documentation roadmap.",
+      "the major architectural approaches taken and their relationship to key",
+      "the relationship between implementation constructs and architectural",
+      "a mapping between architectural elements and key requirements."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 162
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) One should not proceed with architectural design until...",
+    "choices": [
+      "architectural drivers are known with some confidence.",
+      "functional requirementshavebeendocumentedandvalidated.",
+      "quality attribute requirements have been documented and validated.",
+      "design constraints have been documented and validated."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 163
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following istrue? architectural design. requirements analysis. architectural design. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Non-architecturaldesignshouldbeginonlyafter thecompletion of",
+      "Architecturaldesignshouldnotbeginbeforethecompletionof",
+      "Non-architectural designmaybeginbeforethecompletion of",
+      "Architecturaldesignshouldbeginbeforerequirementsanalysis."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 164
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Attribute-Driven Design (ADD) is an approach to defining software architecture where decomposition is basedon... cohesion. requirements. coherence.",
+    "choices": [
+      "minimizing interactions between architecturally significant elements.",
+      "recursive decomposition of functional partitions to maximize architectural",
+      "applying architectural patterns and tactics to satisfy quality attribute",
+      "compartmentalizing functions and behaviors to maximize architectural"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 165
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not an input of the ADD method?",
+    "choices": [
+      "Quality attribute requirements",
+      "Module decomposition requirements",
+      "Functional requirements",
+      "Design constraints"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 166
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Whichof thefollowing isleast likely tobeabenefitofarchitectureevaluations? invalidrequirements. architecture to correct problems. SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Theyprovideinput intowhereanarchitecturecanbeimproved.",
+      "Theyprovideaforumforidentifyinganddiscussingunclear, missing, or",
+      "Theyallowimmediatestakeholder inputabouthowtoredesign an",
+      "They result in improved communications between stakeholders."
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 167
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is the least desirable point in the software life cycle to perform an architectureevaluation?",
+    "choices": [
+      "When acquiring a system",
+      "When building asystem",
+      "When the system is first released",
+      "When substantial changes are proposed for a system"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 168
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is unlikely to be a cost associated with architecture evaluations?",
+    "choices": [
+      "Managing an organization's architecture evaluation capability",
+      "Training the evaluation team",
+      "Excessive communication among stakeholders",
+      "Loss of productivity for senior designers"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 169
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Architecture evaluation methods generally fall into what two categories? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Scenario verification and prototyping techniques",
+      "Questioning and measuring techniques",
+      "Simulation-basedandquestionnaire-basedtechniques",
+      "Checklist and quantitative techniques"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 170
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In questionnaire-based evaluation techniques...",
+    "choices": [
+      "the architect answers a prepared list of questions.",
+      "detailed sets of yes/no questions focus on particular qualities.",
+      "the quality of the design process is measured.",
+      "specific interactions between a system and stakeholder are described."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 171
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In scenario-based evaluation techniques...",
+    "choices": [
+      "the architect answers a prepared list of questions.",
+      "detailed sets of yes/no questions focus on particular qualities.",
+      "the quality of the design process is measured.",
+      "specific interactions between a system and stakeholder are described."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 172
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In checklist-based evaluation techniques... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "the architect answers a prepared list of questions.",
+      "detailed sets of yes/no questions focus on particular qualities.",
+      "the quality of the design process is measured.",
+      "specific interactions between a system and stakeholder are described."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 173
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In an architectural evaluation, the term \"metrics\" means...",
+    "choices": [
+      "quantitative and observablemeasuresof anarchitecture.",
+      "numericmeasuresof thequalityof thedesignprocess.",
+      "numericmeasures of thequalityof theevaluationprocess.",
+      "standardized butqualitativemeasuresof an architecture."
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 174
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not a focus of metric-based architecture evaluations?",
+    "choices": [
+      "Results of applying metrics.",
+      "Choosing a set of metrics",
+      "Comparing different sets of metrics",
+      "Assumptionsunderlyingthe metrics"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 175
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not a typical output from an architectural evaluation? SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "Detailed implementation plans",
+      "Enhancedsystemdocumentation",
+      "Setsofscenariosfor futureuse",
+      "Sets of ranked risks or issues"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 176
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The purpose of the ATAM is to...",
+    "choices": [
+      "discover the right architecture for a system.",
+      "assess the consequences of architectural decisions.",
+      "provide precise analyses.",
+      "comparecompetingarchitecturaldesignsforasystem."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 177
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) A quality attribute utilitytree... tradeoffs.",
+    "choices": [
+      "facilitates the derivation of quality attribute scenarios from architectural",
+      "measures the utility of proposed design alternatives.",
+      "maps architectural patterns to quality attributes.",
+      "prioritizes a list of quality attribute scenarios."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 178
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In the context of software architecture evaluations, which of the following best describes \"a risk?\" responses positively while negatively affecting others attribute response measure SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "A potentially problematic architectural decision",
+      "Anarchitectural decisionthataffectsoneormorequality attribute",
+      "An architectural decision that is positively correlated to at least one quality",
+      "A good architectural decision implicit in the architecture"
+    ],
+    "answer": 0,
+    "shortAnswer": null,
+    "id": 179
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In the context of software architecture evaluations, which of the following best describes \"a tradeoff?\" responses positively while negatively affecting others attribute response measure",
+    "choices": [
+      "A potentially problematic architectural decision",
+      "Anarchitectural decisionthataffectsoneormorequality attribute",
+      "An architectural decision that is positively correlated to at least one quality",
+      "A good architectural decision implicit in the architecture"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 180
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In the context of software architecture evaluations, which of the following best describes \"a sensitivity point?\" responses positively while negatively affecting others attribute response measure SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "A potentially problematic architectural decision",
+      "Anarchitectural decisionthataffectsoneormorequality attribute",
+      "An architectural decision that is positively correlated to at least one quality",
+      "A good architectural decision implicit in the architecture"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 181
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) In the context of software architecture evaluations, which of the following best describes \"a nonrisk?\" responses positively while negatively affecting others attribute response measure",
+    "choices": [
+      "A potentially problematic architectural decision",
+      "Anarchitectural decisionthataffectsoneormorequality attribute",
+      "An architectural decision that is positively correlated to at least one quality",
+      "A good architectural decision implicit in the architecture"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 182
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not characteristic of a software product line? features. of core assets.",
+    "choices": [
+      "A software product line comprises a set of similar software systems.",
+      "Productsinasoftwareproduct lineshareacommon,managed set of",
+      "A software product line minimizes constraints on product variation.",
+      "Products in a software product line are developedfrom a common set"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 183
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Software product line architectures epitomize strategic, planned reuse that might very well include reuse of all of the following except for... SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "architectural designs, code, and test plans.",
+      "requirements, performance models,andnetworkloadanalyses.",
+      "work breakdown structures, project plans, and project schedules.",
+      "user documentation, product-specific features, and development tools."
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 184
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The \"scope\" of a product line architecture refers to... E. none of the above",
+    "choices": [
+      "what stakeholders will be involved in defining the product line.",
+      "whichproductsareincludedintheproduct lineand whichare not.",
+      "what markets and users will be targeted by the product line.",
+      "how product variations willimpact thedevelopment schedule."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 185
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The scope of a product line should be... product line. and to minimize maintenance efforts. able to satisfy. E. none of the above",
+    "choices": [
+      "asnarrow aspossibleto maximizethebenefitweget from developing the",
+      "not too narrow and not too broad to justify the investment in development",
+      "asbroadaspossibletomaximizethenumberof stakeholder needs we are",
+      "defined broadly until the first product is released."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 186
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Variationbetweentwoormoreproductsinasoftwareproduct linemight include differences in... E. none of the above SAPP SEI Exam 2015 www.thomasgalliker.ch",
+    "choices": [
+      "functionalandqualityattributerequirements.",
+      "target platforms and product configurations.",
+      "target markets and user interfaces.",
+      "all of the above"
+    ],
+    "answer": 3,
+    "shortAnswer": null,
+    "id": 187
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Whichof thefollowinganswersisfalse?It isparticularlyimportant toevaluatea product line architecture because... organization. developed separately. for a single product.",
+    "choices": [
+      "agoodarchitecturemaybecritical tothesuccessof the",
+      "productsthatdeviatefromthecoreassetbasecanbeidentified and",
+      "many software systems will depend on the architecture.",
+      "theinvestment isgreater thantheinvestment increatingthe architecture"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 188
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of thefollowing answers is false ? It isparticularlyimportant toevaluatea product line architecture because... organization. developed separately. for a single product.",
+    "choices": [
+      "agoodarchitecturemaybecritical tothesuccessof the",
+      "productsthatdeviatefromthecoreassetbasecanbeidentified and",
+      "many software systems will depend on the architecture.",
+      "theinvestment isgreater thantheinvestment increatingthe architecture"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 189
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Which of the following is not true for product lines? members.",
+    "choices": [
+      "Tools and processes must be robust.",
+      "Architecture must support variation between skills of development team",
+      "Software components must be designed to be general.",
+      "Architecturemustsupportvariationbetweenproducts."
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 190
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) The World Wide Web case study illustrates all of the following except... requirements. environment. requirements.",
+    "choices": [
+      "the Architecture Business Cycle in action.",
+      "how technological advances tend to stabilize attribute",
+      "the influence an architecture can have on the technical, business, and social",
+      "how architectural decisions lead to the achievement of quality attribute"
+    ],
+    "answer": 1,
+    "shortAnswer": null,
+    "id": 191
+  },
+  {
+    "type": "mcq",
+    "question": "(0.200 point) Whichof thefollowing factorscontributedtheleast tothesuccessofCelsius Tech's software product line architecture?",
+    "choices": [
+      "Domainknowledgeandexperiencewithsimilarsystems",
+      "Building similar systems in parallel",
+      "Coding expertise in command and control systems",
+      "Emphasis on information hiding and encapsulation"
+    ],
+    "answer": 2,
+    "shortAnswer": null,
+    "id": 192
+  }
+]
